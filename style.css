@@ -1,0 +1,60 @@
+@font-face {
+    font-family: 'GeowunBatang-Regular.ttf'; /* Nome no css */
+    src: url('assets/fonts/GowunBatang-Regular.ttf') format('truetype'); /* Caminho da fonte */
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+@font-face {
+    font-family: 'RethinkSans-VariableFont_wght.ttf'; /* Nome no css */
+    src: url('assets/fonts/RethinkSans-VariableFont_wght.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+*{
+    padding: 0;
+    margin: 0;
+    /* background-color: #1a1a1a; Mudar a cor do fundo */
+}
+
+body{
+    background-color: #FCFAF6;
+    font-family: 'GeowunBatang-Regular.ttf', normal;
+}
+
+li a{
+    text-decoration: none; /*Remove o sublinhado */
+    font-size: 18px; /* Tamanho da font*/
+    color: #000000; /*Mudar a cor da font*/
+    padding: 30px;
+}
+
+li{
+    list-style: none; /* Remover formartação da lista*/
+    display: flex;
+}
+
+ul{
+    display: flex; /*Indica a prpriedade FlexBox*/
+    flex-direction: row; /*Colocar os elementos na horizontal ou na vertical*/
+
+}
+
+.menu{
+    display: flex;
+    gap: 10px;
+}
+
+.barra-pesquisa{
+    background-color: #F6F0E4;
+    display: flex;
+}
+
+.texto-pesquisa{
+    display: flex;
+    font-family: 'RethinkSans-VariableFont_wght.ttf', normal;
+    
+}
